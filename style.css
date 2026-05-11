@@ -1,0 +1,66 @@
+ *
+{
+    width:0;
+    height: 0;
+    box-sizing: border-box;
+}
+body
+{
+    background-color: black
+}
+.box
+{
+    width: 350px;
+    height: 850px;
+    background-color: rgb( 37, 36, 36);
+    border-radius: 20px;
+    margin-top: 70px;
+    margin-left: 100px;
+    padding-top: 20px;
+    position: fixed;
+    color: white;
+    
+
+}
+.box1
+{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(26, 22, 22);
+    border-radius: 20px;
+    justify-self: center;
+    background-image: url(https://images.icon-icons.com/4182/PNG/512/avatar_person_people_character_user_metaverse_metapeople_profile_picture_global_punk_man_long_shirt_fashion_mohawk_hairstyle_hair_icon_262225.png.png);
+    box-sizing: border-box;
+
+}
+.box2
+{
+    width: 2000px;
+    height: 2000px;
+    background-color: rgb(37, 36, 36);
+    border-radius: 60px;
+    padding-top: 20px;
+    margin-left: 500px;
+    position: relative;
+    bottom: 20px;
+}
+.box3
+{
+width: 500px;
+height: 300px;
+background-color: rgb(26, 22, 22);
+border-radius: 60px;
+padding-left: 50px;
+}
+.box4
+{
+    width: 500px;
+    height: 300px;
+    background-color: rgb(26, 22, 22);
+    border-radius: 60px;
+    padding-left: 50px;
+    margin-top: 20px;
+}
+{
+    
+}
